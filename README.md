@@ -75,3 +75,7 @@ Model checkpoints are not included (30–60 MB each).
 Each `run_*.sh` script reproduces one round from the log. `run_all.sh` runs the original v1 phases
 (`core`, `lr`, `seeds`, `ablate`, `context`). Runs that already have `runs/X/done.json` are skipped, so a phase can be stopped and resumed.
 See [RUN.md](RUN.md) for options. Out of memory: `--batch 8`. CPU smoke test: `--allow_cpu --max_steps 50`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
