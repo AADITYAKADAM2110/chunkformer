@@ -1,0 +1,57 @@
+[pool sparse==dense rate=0.05] max diff = 5.57e-16  -> PASS
+[pool sparse==dense rate=0.25] max diff = 3.94e-16  -> PASS
+[pool sparse==dense rate=0.9] max diff = 2.26e-16  -> PASS
+[local attn blocked==band w=8 T=64] max diff = 2.78e-16  -> PASS
+[local attn blocked==band w=8 T=61] max diff = 2.22e-16  -> PASS
+[local attn blocked==band w=16 T=37] max diff = 1.11e-16  -> PASS
+[local attn blocked==band w=5 T=5] max diff = 2.22e-16  -> PASS
+[local attn blocked==band w=32 T=20] max diff = 1.11e-16  -> PASS
+[leak learned k=4 conv (max overflow 0.46)] max diff = 0.00e+00  -> PASS
+[trim learned k=4 conv] max diff = 0.00e+00  -> PASS
+[leak learned k=4 conv bias=-3 (max overflow 0.02)] max diff = 1.94e-07  -> PASS
+[trim learned k=4 conv bias=-3] max diff = 2.68e-07  -> PASS
+[leak learned k=4 conv bias=+3 (max overflow 0.61)] max diff = 0.00e+00  -> PASS
+[trim learned k=4 conv bias=+3] max diff = 0.00e+00  -> PASS
+[leak fixed k=2 conv (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=2 conv] max diff = 3.58e-07  -> PASS
+[leak fixed k=4 conv (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 conv] max diff = 4.02e-07  -> PASS
+[leak fixed k=8 conv (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=8 conv] max diff = 2.38e-07  -> PASS
+[leak fixed k=4 attn (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn] max diff = 4.02e-07  -> PASS
+[leak learned k=4 attn (max overflow 0.49)] max diff = 0.00e+00  -> PASS
+[trim learned k=4 attn] max diff = 0.00e+00  -> PASS
+[leak fixed k=4 attn+dec3 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3] max diff = 5.29e-07  -> PASS
+[leak fixed k=4 attn+nochunk (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+nochunk] max diff = 0.00e+00  -> PASS
+[leak fixed k=4 attn+dec3+x2 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3+x2] max diff = 6.09e-07  -> PASS
+[leak fixed k=4 attn+x8 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+x8] max diff = 4.92e-07  -> PASS
+[leak fixed k=2 attn+xall (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=2 attn+xall] max diff = 5.22e-07  -> PASS
+[leak learned k=4 attn+xall (max overflow 0.46)] max diff = 0.00e+00  -> PASS
+[trim learned k=4 attn+xall] max diff = 0.00e+00  -> PASS
+[leak learned k=4 attn+xall bias=-3 (max overflow 0.00)] max diff = 3.73e-07  -> PASS
+[trim learned k=4 attn+xall bias=-3] max diff = 4.30e-07  -> PASS
+[leak learned k=4 attn+x8 bias=+3 (max overflow 0.63)] max diff = 0.00e+00  -> PASS
+[trim learned k=4 attn+x8 bias=+3] max diff = 0.00e+00  -> PASS
+[leak fixed k=4 attn+dec3+x8+g1 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3+x8+g1] max diff = 7.67e-07  -> PASS
+[leak fixed k=4 attn+dec3+x8+g2 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3+x8+g2] max diff = 4.92e-07  -> PASS
+[leak learned k=4 attn+dec3+x8+g1 (max overflow 0.54)] max diff = 0.00e+00  -> PASS
+[trim learned k=4 attn+dec3+x8+g1] max diff = 0.00e+00  -> PASS
+[leak fixed k=4 attn+dec3+nochunk+g1 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3+nochunk+g1] max diff = 0.00e+00  -> PASS
+[leak fixed k=4 attn+dec3+nochunk+g1+e1 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3+nochunk+g1+e1] max diff = 0.00e+00  -> PASS
+[leak fixed k=4 attn+dec3+x8+g1+e1 (max overflow 0.00)] max diff = 0.00e+00  -> PASS
+[trim fixed k=4 attn+dec3+x8+g1+e1] max diff = 7.60e-07  -> PASS
+[mutant xattn reads 1 slot ahead (fixed, R=2) is caught (1/diff)] max diff = 5.18e+00  -> PASS
+[mutant xattn reads 1 slot ahead (fixed, R=0) is caught (1/diff)] max diff = 5.96e+00  -> PASS
+[mutant xattn reads 1 slot ahead (learned, R=0) is caught (1/diff)] max diff = 9.57e+00  -> PASS
+[leak vanilla sanity] max diff = 0.00e+00  -> PASS
+ALL PASS

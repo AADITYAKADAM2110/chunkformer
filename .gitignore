@@ -1,0 +1,10 @@
+# Python environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset (enwik8, auto-downloads on first run)
+data/
+
+# Model checkpoints (30-60 MB each, too large for git)
+*.pt

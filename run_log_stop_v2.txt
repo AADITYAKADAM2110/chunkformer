@@ -1,0 +1,9 @@
+swa64 done at 10:17:38
+killed bash.exe 12408
+killed bash.exe 444
+killed bash.exe 14928
+killed bash.exe 30876
+killed bash.exe 27620
+killed bash.exe 31292
+killed python.exe 27136
+v2 stopped at 10:18:28

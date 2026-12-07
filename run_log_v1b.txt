@@ -1,0 +1,457 @@
+Mon Nov 30 03:35:22 GMTST 2026
+chunk params=14.56M  est train FLOPs/byte=38.5M  device=cuda
+{"val_bpb": 8.075873332891586, "used": 0.80129574239254, "overflow": 0.0, "slots": 256.05, "p_space": 0.2550220388074671, "p_other": 0.24996447335945773, "step": 0, "train_s": 0.0, "bytes": 0, "flops": 0.0}
+step 50 t=8s train_bpb=3.974 lr=7.50e-04 106814 B/s slots=243 overflow=0.000
+step 100 t=15s train_bpb=3.070 lr=1.50e-03 107120 B/s slots=263 overflow=0.000
+step 150 t=23s train_bpb=2.605 lr=1.50e-03 107160 B/s slots=251 overflow=0.000
+step 200 t=31s train_bpb=2.429 lr=1.50e-03 107126 B/s slots=260 overflow=0.000
+step 250 t=38s train_bpb=2.262 lr=1.50e-03 107100 B/s slots=258 overflow=0.000
+step 300 t=46s train_bpb=2.346 lr=1.49e-03 107187 B/s slots=251 overflow=0.000
+step 350 t=53s train_bpb=2.171 lr=1.49e-03 107205 B/s slots=255 overflow=0.000
+{"val_bpb": 2.2095606333954243, "used": 0.7957918882369995, "overflow": 0.0, "slots": 256.5, "p_space": 0.23865141900824555, "p_other": 0.25053900269287194, "step": 393, "train_s": 60.1, "bytes": 6438912, "flops": 247644882468864.0}
+step 400 t=61s train_bpb=2.219 lr=1.49e-03 107145 B/s slots=255 overflow=0.000
+step 450 t=69s train_bpb=2.097 lr=1.49e-03 107169 B/s slots=254 overflow=0.000
+step 500 t=76s train_bpb=2.360 lr=1.49e-03 107144 B/s slots=262 overflow=0.000
+step 550 t=84s train_bpb=2.134 lr=1.48e-03 107094 B/s slots=264 overflow=0.000
+step 600 t=92s train_bpb=2.125 lr=1.48e-03 107120 B/s slots=264 overflow=0.000
+step 650 t=99s train_bpb=2.174 lr=1.48e-03 107114 B/s slots=257 overflow=0.000
+step 700 t=107s train_bpb=2.115 lr=1.47e-03 107097 B/s slots=249 overflow=0.000
+step 750 t=115s train_bpb=2.001 lr=1.47e-03 107102 B/s slots=271 overflow=0.000
+{"val_bpb": 2.058204154221099, "used": 0.7947633981704711, "overflow": 0.0, "slots": 260.55, "p_space": 0.2473470879546583, "p_other": 0.2488042529934588, "step": 785, "train_s": 120.1, "bytes": 12861440, "flops": 494659625287680.0}
+step 800 t=122s train_bpb=2.061 lr=1.46e-03 107092 B/s slots=263 overflow=0.000
+step 850 t=130s train_bpb=1.986 lr=1.46e-03 107086 B/s slots=262 overflow=0.000
+step 900 t=138s train_bpb=1.994 lr=1.45e-03 107073 B/s slots=253 overflow=0.000
+step 950 t=145s train_bpb=1.850 lr=1.45e-03 107076 B/s slots=267 overflow=0.000
+step 1000 t=153s train_bpb=1.957 lr=1.44e-03 107097 B/s slots=257 overflow=0.000
+step 1050 t=161s train_bpb=2.092 lr=1.44e-03 107110 B/s slots=269 overflow=0.000
+step 1100 t=168s train_bpb=2.062 lr=1.43e-03 107124 B/s slots=248 overflow=0.000
+step 1150 t=176s train_bpb=1.870 lr=1.43e-03 107131 B/s slots=259 overflow=0.000
+{"val_bpb": 1.9937117694356439, "used": 0.8021157175302506, "overflow": 0.0, "slots": 258.85, "p_space": 0.25243311878151053, "p_other": 0.2506668615425344, "step": 1178, "train_s": 180.1, "bytes": 19300352, "flops": 742304507756544.0}
+step 1200 t=183s train_bpb=1.915 lr=1.42e-03 107146 B/s slots=257 overflow=0.000
+step 1250 t=191s train_bpb=2.069 lr=1.41e-03 107156 B/s slots=248 overflow=0.000
+step 1300 t=199s train_bpb=2.103 lr=1.41e-03 107158 B/s slots=256 overflow=0.000
+step 1350 t=206s train_bpb=2.024 lr=1.40e-03 107152 B/s slots=256 overflow=0.000
+step 1400 t=214s train_bpb=1.891 lr=1.39e-03 107159 B/s slots=271 overflow=0.000
+step 1450 t=222s train_bpb=1.919 lr=1.38e-03 107170 B/s slots=259 overflow=0.000
+step 1500 t=229s train_bpb=2.075 lr=1.38e-03 107175 B/s slots=254 overflow=0.000
+step 1550 t=237s train_bpb=1.817 lr=1.37e-03 107177 B/s slots=254 overflow=0.000
+{"val_bpb": 1.9496996892533425, "used": 0.7787640869617463, "overflow": 0.0, "slots": 255.85, "p_space": 0.23320003748477283, "p_other": 0.24523039877393665, "step": 1571, "train_s": 240.1, "bytes": 25739264, "flops": 989949390225408.0}
+step 1600 t=245s train_bpb=1.871 lr=1.36e-03 107181 B/s slots=264 overflow=0.000
+step 1650 t=252s train_bpb=1.897 lr=1.35e-03 107203 B/s slots=261 overflow=0.000
+step 1700 t=260s train_bpb=1.932 lr=1.34e-03 107205 B/s slots=263 overflow=0.000
+step 1750 t=267s train_bpb=1.915 lr=1.33e-03 107222 B/s slots=252 overflow=0.000
+step 1800 t=275s train_bpb=1.930 lr=1.32e-03 107213 B/s slots=264 overflow=0.000
+step 1850 t=283s train_bpb=1.840 lr=1.31e-03 107224 B/s slots=247 overflow=0.000
+step 1900 t=290s train_bpb=2.026 lr=1.30e-03 107229 B/s slots=251 overflow=0.000
+step 1950 t=298s train_bpb=1.867 lr=1.29e-03 107225 B/s slots=254 overflow=0.000
+{"val_bpb": 1.9082933354125284, "used": 0.8043259590864181, "overflow": 0.0, "slots": 259.5, "p_space": 0.24032876976119769, "p_other": 0.25336163801899486, "step": 1964, "train_s": 300.1, "bytes": 32178176, "flops": 1237594272694272.0}
+step 2000 t=306s train_bpb=2.044 lr=1.28e-03 107239 B/s slots=262 overflow=0.000
+step 2050 t=313s train_bpb=1.913 lr=1.27e-03 107242 B/s slots=262 overflow=0.000
+step 2100 t=321s train_bpb=1.859 lr=1.26e-03 107234 B/s slots=263 overflow=0.000
+step 2150 t=328s train_bpb=1.808 lr=1.25e-03 107236 B/s slots=256 overflow=0.000
+step 2200 t=336s train_bpb=1.918 lr=1.24e-03 107234 B/s slots=246 overflow=0.000
+step 2250 t=344s train_bpb=1.728 lr=1.23e-03 107244 B/s slots=263 overflow=0.000
+step 2300 t=351s train_bpb=1.800 lr=1.22e-03 107258 B/s slots=260 overflow=0.000
+step 2350 t=359s train_bpb=1.888 lr=1.21e-03 107271 B/s slots=266 overflow=0.000
+{"val_bpb": 1.8661208246595185, "used": 0.7932786256074905, "overflow": 0.0, "slots": 259.05, "p_space": 0.23297623182643154, "p_other": 0.2505167654719489, "step": 2358, "train_s": 360.1, "bytes": 38633472, "flops": 1485869294813184.0}
+step 2400 t=367s train_bpb=1.820 lr=1.20e-03 107278 B/s slots=259 overflow=0.000
+step 2450 t=374s train_bpb=1.880 lr=1.18e-03 107281 B/s slots=252 overflow=0.000
+step 2500 t=382s train_bpb=1.872 lr=1.17e-03 107282 B/s slots=258 overflow=0.000
+step 2550 t=389s train_bpb=1.755 lr=1.16e-03 107290 B/s slots=262 overflow=0.000
+step 2600 t=397s train_bpb=1.806 lr=1.15e-03 107296 B/s slots=256 overflow=0.000
+step 2650 t=405s train_bpb=1.742 lr=1.14e-03 107303 B/s slots=250 overflow=0.000
+step 2700 t=412s train_bpb=1.566 lr=1.12e-03 107314 B/s slots=262 overflow=0.000
+step 2750 t=420s train_bpb=1.727 lr=1.11e-03 107315 B/s slots=253 overflow=0.000
+{"val_bpb": 1.8446499687804552, "used": 0.7817711025476456, "overflow": 0.0, "slots": 253.1, "p_space": 0.23010987002014738, "p_other": 0.24680325988489454, "step": 2752, "train_s": 420.2, "bytes": 45088768, "flops": 1734144316932096.0}
+step 2800 t=427s train_bpb=1.616 lr=1.10e-03 107332 B/s slots=249 overflow=0.000
+step 2850 t=435s train_bpb=1.756 lr=1.09e-03 107348 B/s slots=259 overflow=0.000
+step 2900 t=443s train_bpb=1.775 lr=1.07e-03 107356 B/s slots=262 overflow=0.000
+step 2950 t=450s train_bpb=1.773 lr=1.06e-03 107362 B/s slots=258 overflow=0.000
+step 3000 t=458s train_bpb=1.721 lr=1.05e-03 107369 B/s slots=252 overflow=0.000
+step 3050 t=465s train_bpb=1.591 lr=1.03e-03 107373 B/s slots=256 overflow=0.000
+step 3100 t=473s train_bpb=1.770 lr=1.02e-03 107373 B/s slots=255 overflow=0.000
+{"val_bpb": 1.8210367938126542, "used": 0.7886874824762344, "overflow": 0.0, "slots": 256.85, "p_space": 0.27308382134869486, "p_other": 0.24257329992637, "step": 3146, "train_s": 480.0, "bytes": 51544064, "flops": 1982419339051008.0}
+step 3150 t=481s train_bpb=1.711 lr=1.01e-03 107377 B/s slots=245 overflow=0.000
+step 3200 t=488s train_bpb=1.729 lr=9.93e-04 107388 B/s slots=251 overflow=0.000
+step 3250 t=496s train_bpb=1.677 lr=9.80e-04 107398 B/s slots=258 overflow=0.000
+step 3300 t=503s train_bpb=1.932 lr=9.66e-04 107404 B/s slots=255 overflow=0.000
+step 3350 t=511s train_bpb=1.721 lr=9.52e-04 107404 B/s slots=257 overflow=0.000
+step 3400 t=519s train_bpb=1.794 lr=9.38e-04 107408 B/s slots=251 overflow=0.000
+step 3450 t=526s train_bpb=1.660 lr=9.25e-04 107416 B/s slots=260 overflow=0.000
+step 3500 t=534s train_bpb=1.793 lr=9.11e-04 107424 B/s slots=254 overflow=0.000
+{"val_bpb": 1.7925530701724186, "used": 0.7935232996940613, "overflow": 0.0, "slots": 257.45, "p_space": 0.24458831126972488, "p_other": 0.2487863797969798, "step": 3541, "train_s": 540.0, "bytes": 58015744, "flops": 2231324500819968.0}
+step 3550 t=541s train_bpb=1.642 lr=8.97e-04 107431 B/s slots=252 overflow=0.000
+step 3600 t=549s train_bpb=1.748 lr=8.83e-04 107438 B/s slots=250 overflow=0.000
+step 3650 t=557s train_bpb=1.781 lr=8.69e-04 107444 B/s slots=256 overflow=0.000
+step 3700 t=564s train_bpb=1.777 lr=8.55e-04 107451 B/s slots=264 overflow=0.000
+step 3750 t=572s train_bpb=1.810 lr=8.40e-04 107457 B/s slots=251 overflow=0.000
+step 3800 t=579s train_bpb=1.703 lr=8.26e-04 107456 B/s slots=254 overflow=0.000
+step 3850 t=587s train_bpb=1.724 lr=8.12e-04 107462 B/s slots=256 overflow=0.000
+step 3900 t=595s train_bpb=1.578 lr=7.98e-04 107467 B/s slots=253 overflow=0.000
+{"val_bpb": 1.7648182621836301, "used": 0.7696067988872528, "overflow": 0.0, "slots": 248.75, "p_space": 0.24435003348544354, "p_other": 0.24017222901683286, "step": 3936, "train_s": 600.0, "bytes": 64487424, "flops": 2480229662588928.0}
+step 3950 t=602s train_bpb=1.666 lr=7.84e-04 107476 B/s slots=259 overflow=0.000
+step 4000 t=610s train_bpb=1.633 lr=7.70e-04 107484 B/s slots=247 overflow=0.000
+step 4050 t=617s train_bpb=1.816 lr=7.55e-04 107489 B/s slots=247 overflow=0.000
+step 4100 t=625s train_bpb=1.749 lr=7.41e-04 107497 B/s slots=251 overflow=0.000
+step 4150 t=632s train_bpb=1.729 lr=7.27e-04 107501 B/s slots=258 overflow=0.000
+step 4200 t=640s train_bpb=1.571 lr=7.13e-04 107502 B/s slots=262 overflow=0.000
+step 4250 t=648s train_bpb=1.736 lr=6.99e-04 107508 B/s slots=255 overflow=0.000
+step 4300 t=655s train_bpb=1.852 lr=6.85e-04 107514 B/s slots=258 overflow=0.000
+{"val_bpb": 1.744046214810685, "used": 0.7685452044010163, "overflow": 0.0, "slots": 249.15, "p_space": 0.23711465678273047, "p_other": 0.24092049116302286, "step": 4332, "train_s": 660.1, "bytes": 70975488, "flops": 2729764964007936.0}
+step 4350 t=663s train_bpb=1.841 lr=6.71e-04 107522 B/s slots=250 overflow=0.000
+step 4400 t=670s train_bpb=1.728 lr=6.57e-04 107530 B/s slots=252 overflow=0.000
+step 4450 t=678s train_bpb=1.679 lr=6.43e-04 107542 B/s slots=251 overflow=0.000
+step 4500 t=686s train_bpb=1.680 lr=6.30e-04 107544 B/s slots=256 overflow=0.000
+step 4550 t=693s train_bpb=1.695 lr=6.16e-04 107547 B/s slots=257 overflow=0.000
+step 4600 t=701s train_bpb=1.685 lr=6.02e-04 107553 B/s slots=250 overflow=0.000
+step 4650 t=708s train_bpb=1.709 lr=5.88e-04 107555 B/s slots=254 overflow=0.000
+step 4700 t=716s train_bpb=1.786 lr=5.75e-04 107560 B/s slots=254 overflow=0.000
+{"val_bpb": 1.726360361710943, "used": 0.7694920390844345, "overflow": 0.0, "slots": 249.6, "p_space": 0.237816553515537, "p_other": 0.241155217766888, "step": 4727, "train_s": 720.0, "bytes": 77447168, "flops": 2978670125776896.0}
+step 4750 t=723s train_bpb=1.740 lr=5.61e-04 107570 B/s slots=251 overflow=0.000
+step 4800 t=731s train_bpb=1.711 lr=5.48e-04 107576 B/s slots=256 overflow=0.000
+step 4850 t=739s train_bpb=1.740 lr=5.35e-04 107580 B/s slots=255 overflow=0.000
+step 4900 t=746s train_bpb=1.603 lr=5.22e-04 107580 B/s slots=253 overflow=0.000
+step 4950 t=754s train_bpb=1.634 lr=5.09e-04 107586 B/s slots=257 overflow=0.000
+step 5000 t=761s train_bpb=1.914 lr=4.96e-04 107588 B/s slots=255 overflow=0.000
+step 5050 t=769s train_bpb=1.668 lr=4.83e-04 107591 B/s slots=250 overflow=0.000
+step 5100 t=777s train_bpb=1.744 lr=4.70e-04 107595 B/s slots=253 overflow=0.000
+{"val_bpb": 1.7045527809997558, "used": 0.7705381870269775, "overflow": 0.0, "slots": 249.3, "p_space": 0.23399238947438142, "p_other": 0.24212981542175918, "step": 5123, "train_s": 780.1, "bytes": 83935232, "flops": 3228205427195904.0}
+step 5150 t=784s train_bpb=1.573 lr=4.57e-04 107599 B/s slots=257 overflow=0.000
+step 5200 t=792s train_bpb=1.688 lr=4.45e-04 107609 B/s slots=250 overflow=0.000
+step 5250 t=799s train_bpb=1.656 lr=4.33e-04 107615 B/s slots=252 overflow=0.000
+step 5300 t=807s train_bpb=1.709 lr=4.20e-04 107621 B/s slots=251 overflow=0.000
+step 5350 t=814s train_bpb=1.675 lr=4.08e-04 107625 B/s slots=258 overflow=0.000
+step 5400 t=822s train_bpb=1.578 lr=3.97e-04 107630 B/s slots=257 overflow=0.000
+step 5450 t=830s train_bpb=1.659 lr=3.85e-04 107630 B/s slots=249 overflow=0.000
+step 5500 t=837s train_bpb=1.666 lr=3.73e-04 107634 B/s slots=257 overflow=0.000
+{"val_bpb": 1.6882522653509788, "used": 0.7899593442678452, "overflow": 0.0, "slots": 256.5, "p_space": 0.21392533868322935, "p_other": 0.2523026847368073, "step": 5519, "train_s": 840.1, "bytes": 90423296, "flops": 3477740728614912.0}
+step 5550 t=845s train_bpb=1.641 lr=3.62e-04 107637 B/s slots=252 overflow=0.000
+step 5600 t=852s train_bpb=1.636 lr=3.50e-04 107643 B/s slots=250 overflow=0.000
+step 5650 t=860s train_bpb=1.569 lr=3.39e-04 107649 B/s slots=255 overflow=0.000
+step 5700 t=867s train_bpb=1.651 lr=3.29e-04 107656 B/s slots=251 overflow=0.000
+step 5750 t=875s train_bpb=1.703 lr=3.18e-04 107663 B/s slots=251 overflow=0.000
+step 5800 t=883s train_bpb=1.543 lr=3.07e-04 107668 B/s slots=254 overflow=0.000
+step 5850 t=890s train_bpb=1.541 lr=2.97e-04 107676 B/s slots=250 overflow=0.000
+step 5900 t=898s train_bpb=1.654 lr=2.87e-04 107682 B/s slots=249 overflow=0.000
+{"val_bpb": 1.666781641648494, "used": 0.7855227500200271, "overflow": 0.0, "slots": 256.35, "p_space": 0.2372097735686472, "p_other": 0.24704829503149267, "step": 5916, "train_s": 900.1, "bytes": 96927744, "flops": 3727906169683968.0}
+step 5950 t=905s train_bpb=1.580 lr=2.77e-04 107683 B/s slots=264 overflow=0.000
+step 6000 t=913s train_bpb=1.722 lr=2.67e-04 107689 B/s slots=254 overflow=0.000
+step 6050 t=920s train_bpb=1.687 lr=2.58e-04 107694 B/s slots=249 overflow=0.000
+step 6100 t=928s train_bpb=1.608 lr=2.48e-04 107700 B/s slots=255 overflow=0.000
+step 6150 t=936s train_bpb=1.707 lr=2.39e-04 107704 B/s slots=252 overflow=0.000
+step 6200 t=943s train_bpb=1.414 lr=2.30e-04 107709 B/s slots=255 overflow=0.000
+step 6250 t=951s train_bpb=1.651 lr=2.22e-04 107711 B/s slots=252 overflow=0.000
+step 6300 t=958s train_bpb=1.650 lr=2.13e-04 107716 B/s slots=248 overflow=0.000
+{"val_bpb": 1.6551569989105077, "used": 0.7871227383613586, "overflow": 0.0, "slots": 255.35, "p_space": 0.22719737289724398, "p_other": 0.24919478319829907, "step": 6312, "train_s": 960.1, "bytes": 103415808, "flops": 3977441471102976.0}
+step 6350 t=966s train_bpb=1.636 lr=2.05e-04 107722 B/s slots=253 overflow=0.000
+step 6400 t=973s train_bpb=1.600 lr=1.97e-04 107726 B/s slots=260 overflow=0.000
+step 6450 t=981s train_bpb=1.534 lr=1.89e-04 107730 B/s slots=256 overflow=0.000
+step 6500 t=988s train_bpb=1.605 lr=1.82e-04 107736 B/s slots=252 overflow=0.000
+step 6550 t=996s train_bpb=1.694 lr=1.74e-04 107739 B/s slots=260 overflow=0.000
+step 6600 t=1004s train_bpb=1.454 lr=1.67e-04 107743 B/s slots=256 overflow=0.000
+step 6650 t=1011s train_bpb=1.583 lr=1.60e-04 107746 B/s slots=251 overflow=0.000
+step 6700 t=1019s train_bpb=1.591 lr=1.54e-04 107748 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6474262583663688, "used": 0.7748342901468277, "overflow": 0.0, "slots": 251.75, "p_space": 0.22634800295939367, "p_other": 0.24488328906112117, "step": 6708, "train_s": 1020.0, "bytes": 109903872, "flops": 4226976772521984.0}
+step 6750 t=1026s train_bpb=1.605 lr=1.47e-04 107751 B/s slots=251 overflow=0.000
+step 6800 t=1034s train_bpb=1.545 lr=1.41e-04 107755 B/s slots=253 overflow=0.000
+step 6850 t=1041s train_bpb=1.711 lr=1.36e-04 107760 B/s slots=253 overflow=0.000
+step 6900 t=1049s train_bpb=1.447 lr=1.30e-04 107762 B/s slots=255 overflow=0.000
+step 6950 t=1057s train_bpb=1.539 lr=1.25e-04 107766 B/s slots=249 overflow=0.000
+step 7000 t=1064s train_bpb=1.604 lr=1.20e-04 107771 B/s slots=258 overflow=0.000
+step 7050 t=1072s train_bpb=1.558 lr=1.15e-04 107773 B/s slots=252 overflow=0.000
+step 7100 t=1079s train_bpb=1.599 lr=1.10e-04 107776 B/s slots=250 overflow=0.000
+{"val_bpb": 1.637083084157359, "used": 0.7824824512004852, "overflow": 0.0, "slots": 254.75, "p_space": 0.2368745883771459, "p_other": 0.24600068269750486, "step": 7105, "train_s": 1080.1, "bytes": 116408320, "flops": 4477142213591040.0}
+step 7150 t=1087s train_bpb=1.583 lr=1.06e-04 107776 B/s slots=256 overflow=0.000
+step 7200 t=1095s train_bpb=1.543 lr=1.02e-04 107779 B/s slots=252 overflow=0.000
+step 7250 t=1102s train_bpb=1.592 lr=9.84e-05 107783 B/s slots=249 overflow=0.000
+step 7300 t=1110s train_bpb=1.533 lr=9.49e-05 107785 B/s slots=254 overflow=0.000
+step 7350 t=1117s train_bpb=1.670 lr=9.17e-05 107789 B/s slots=252 overflow=0.000
+step 7400 t=1125s train_bpb=1.649 lr=8.88e-05 107792 B/s slots=258 overflow=0.000
+step 7450 t=1132s train_bpb=1.554 lr=8.62e-05 107793 B/s slots=257 overflow=0.000
+step 7500 t=1140s train_bpb=1.599 lr=8.38e-05 107795 B/s slots=253 overflow=0.000
+{"val_bpb": 1.6310220199808565, "used": 0.7770417630672455, "overflow": 0.0, "slots": 254.05, "p_space": 0.23335451708016175, "p_other": 0.24458370877961746, "step": 7501, "train_s": 1140.1, "bytes": 122896384, "flops": 4726677515010048.0}
+step 7550 t=1148s train_bpb=1.642 lr=8.17e-05 107795 B/s slots=252 overflow=0.000
+step 7600 t=1155s train_bpb=1.563 lr=8.00e-05 107799 B/s slots=257 overflow=0.000
+step 7650 t=1163s train_bpb=1.565 lr=7.84e-05 107800 B/s slots=251 overflow=0.000
+step 7700 t=1170s train_bpb=1.629 lr=7.72e-05 107802 B/s slots=253 overflow=0.000
+step 7750 t=1178s train_bpb=1.554 lr=7.62e-05 107802 B/s slots=249 overflow=0.000
+step 7800 t=1185s train_bpb=1.618 lr=7.55e-05 107805 B/s slots=254 overflow=0.000
+step 7850 t=1193s train_bpb=1.408 lr=7.51e-05 107805 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6274341523150866, "used": 0.7795270442962646, "overflow": 0.0, "slots": 254.3, "p_space": 0.23111169375831772, "p_other": 0.24583447489686286, "step": 7897, "train_s": 1200.1, "bytes": 129384448, "flops": 4976212816429056.0}
+chunk params=17.67M  est train FLOPs/byte=57.1M  device=cuda
+{"val_bpb": 7.977360604184935, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 0, "train_s": 0.0, "bytes": 0, "flops": 0.0}
+step 50 t=11s train_bpb=3.537 lr=7.50e-04 75755 B/s slots=255 overflow=0.000
+step 100 t=22s train_bpb=2.941 lr=1.50e-03 76169 B/s slots=255 overflow=0.000
+step 150 t=32s train_bpb=2.522 lr=1.50e-03 76326 B/s slots=255 overflow=0.000
+step 200 t=43s train_bpb=2.395 lr=1.50e-03 76395 B/s slots=255 overflow=0.000
+step 250 t=54s train_bpb=2.189 lr=1.49e-03 76432 B/s slots=255 overflow=0.000
+{"val_bpb": 2.277749854054236, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 280, "train_s": 60.0, "bytes": 4587520, "flops": 262010956677120.0}
+step 300 t=64s train_bpb=2.273 lr=1.49e-03 76464 B/s slots=255 overflow=0.000
+step 350 t=75s train_bpb=2.118 lr=1.49e-03 76465 B/s slots=255 overflow=0.000
+step 400 t=86s train_bpb=2.133 lr=1.48e-03 76463 B/s slots=255 overflow=0.000
+step 450 t=96s train_bpb=2.032 lr=1.48e-03 76471 B/s slots=255 overflow=0.000
+step 500 t=107s train_bpb=2.298 lr=1.47e-03 76470 B/s slots=255 overflow=0.000
+step 550 t=118s train_bpb=2.066 lr=1.47e-03 76471 B/s slots=255 overflow=0.000
+{"val_bpb": 2.069094302052913, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 561, "train_s": 120.2, "bytes": 9191424, "flops": 524957666770944.0}
+step 600 t=129s train_bpb=2.088 lr=1.46e-03 76466 B/s slots=255 overflow=0.000
+step 650 t=139s train_bpb=2.115 lr=1.45e-03 76466 B/s slots=255 overflow=0.000
+step 700 t=150s train_bpb=2.055 lr=1.45e-03 76472 B/s slots=255 overflow=0.000
+step 750 t=161s train_bpb=1.924 lr=1.44e-03 76470 B/s slots=255 overflow=0.000
+step 800 t=171s train_bpb=1.986 lr=1.43e-03 76473 B/s slots=255 overflow=0.000
+{"val_bpb": 1.9889678687873042, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 841, "train_s": 180.2, "bytes": 13778944, "flops": 786968623448064.0}
+step 850 t=182s train_bpb=1.912 lr=1.42e-03 76467 B/s slots=255 overflow=0.000
+step 900 t=193s train_bpb=1.933 lr=1.41e-03 76468 B/s slots=255 overflow=0.000
+step 950 t=204s train_bpb=1.798 lr=1.40e-03 76472 B/s slots=255 overflow=0.000
+step 1000 t=214s train_bpb=1.910 lr=1.39e-03 76470 B/s slots=255 overflow=0.000
+step 1050 t=225s train_bpb=2.008 lr=1.38e-03 76470 B/s slots=255 overflow=0.000
+step 1100 t=236s train_bpb=1.964 lr=1.37e-03 76472 B/s slots=255 overflow=0.000
+{"val_bpb": 1.9208598927327603, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 1121, "train_s": 240.2, "bytes": 18366464, "flops": 1048979580125184.0}
+step 1150 t=246s train_bpb=1.800 lr=1.36e-03 76469 B/s slots=255 overflow=0.000
+step 1200 t=257s train_bpb=1.858 lr=1.34e-03 76473 B/s slots=255 overflow=0.000
+step 1250 t=268s train_bpb=1.992 lr=1.33e-03 76474 B/s slots=255 overflow=0.000
+step 1300 t=279s train_bpb=2.032 lr=1.32e-03 76474 B/s slots=255 overflow=0.000
+step 1350 t=289s train_bpb=1.919 lr=1.31e-03 76471 B/s slots=255 overflow=0.000
+step 1400 t=300s train_bpb=1.799 lr=1.29e-03 76471 B/s slots=255 overflow=0.000
+{"val_bpb": 1.8857541663019681, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 1401, "train_s": 300.2, "bytes": 22953984, "flops": 1310990536802304.0}
+step 1450 t=311s train_bpb=1.827 lr=1.28e-03 76472 B/s slots=255 overflow=0.000
+step 1500 t=321s train_bpb=1.974 lr=1.26e-03 76471 B/s slots=255 overflow=0.000
+step 1550 t=332s train_bpb=1.739 lr=1.25e-03 76472 B/s slots=255 overflow=0.000
+step 1600 t=343s train_bpb=1.779 lr=1.23e-03 76474 B/s slots=255 overflow=0.000
+step 1650 t=353s train_bpb=1.798 lr=1.22e-03 76475 B/s slots=255 overflow=0.000
+{"val_bpb": 1.8543866461711975, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 1681, "train_s": 360.1, "bytes": 27541504, "flops": 1573001493479424.0}
+step 1700 t=364s train_bpb=1.849 lr=1.20e-03 76478 B/s slots=255 overflow=0.000
+step 1750 t=375s train_bpb=1.802 lr=1.18e-03 76479 B/s slots=255 overflow=0.000
+step 1800 t=386s train_bpb=1.851 lr=1.17e-03 76481 B/s slots=255 overflow=0.000
+step 1850 t=396s train_bpb=1.743 lr=1.15e-03 76481 B/s slots=255 overflow=0.000
+step 1900 t=407s train_bpb=1.937 lr=1.13e-03 76481 B/s slots=255 overflow=0.000
+step 1950 t=418s train_bpb=1.772 lr=1.12e-03 76481 B/s slots=255 overflow=0.000
+{"val_bpb": 1.8171740634742755, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 1961, "train_s": 420.1, "bytes": 32129024, "flops": 1835012450156544.0}
+step 2000 t=428s train_bpb=1.944 lr=1.10e-03 76484 B/s slots=255 overflow=0.000
+step 2050 t=439s train_bpb=1.803 lr=1.08e-03 76483 B/s slots=255 overflow=0.000
+step 2100 t=450s train_bpb=1.758 lr=1.06e-03 76483 B/s slots=255 overflow=0.000
+step 2150 t=461s train_bpb=1.696 lr=1.04e-03 76483 B/s slots=255 overflow=0.000
+step 2200 t=471s train_bpb=1.785 lr=1.02e-03 76484 B/s slots=255 overflow=0.000
+{"val_bpb": 1.789064918047619, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 2241, "train_s": 480.1, "bytes": 36716544, "flops": 2097023406833664.0}
+step 2250 t=482s train_bpb=1.611 lr=1.00e-03 76485 B/s slots=255 overflow=0.000
+step 2300 t=493s train_bpb=1.707 lr=9.85e-04 76484 B/s slots=255 overflow=0.000
+step 2350 t=503s train_bpb=1.786 lr=9.66e-04 76483 B/s slots=255 overflow=0.000
+step 2400 t=514s train_bpb=1.713 lr=9.47e-04 76484 B/s slots=255 overflow=0.000
+step 2450 t=525s train_bpb=1.773 lr=9.27e-04 76484 B/s slots=255 overflow=0.000
+step 2500 t=536s train_bpb=1.760 lr=9.08e-04 76484 B/s slots=255 overflow=0.000
+{"val_bpb": 1.7669378451659237, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 2521, "train_s": 540.0, "bytes": 41304064, "flops": 2359034363510784.0}
+step 2550 t=546s train_bpb=1.646 lr=8.88e-04 76483 B/s slots=255 overflow=0.000
+step 2600 t=557s train_bpb=1.719 lr=8.68e-04 76483 B/s slots=255 overflow=0.000
+step 2650 t=568s train_bpb=1.617 lr=8.48e-04 76483 B/s slots=255 overflow=0.000
+step 2700 t=578s train_bpb=1.477 lr=8.28e-04 76484 B/s slots=255 overflow=0.000
+step 2750 t=589s train_bpb=1.612 lr=8.08e-04 76482 B/s slots=255 overflow=0.000
+step 2800 t=600s train_bpb=1.529 lr=7.88e-04 76483 B/s slots=255 overflow=0.000
+{"val_bpb": 1.7395261323841786, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 2801, "train_s": 600.0, "bytes": 45891584, "flops": 2621045320187904.0}
+step 2850 t=611s train_bpb=1.643 lr=7.68e-04 76482 B/s slots=255 overflow=0.000
+step 2900 t=621s train_bpb=1.655 lr=7.48e-04 76482 B/s slots=255 overflow=0.000
+step 2950 t=632s train_bpb=1.656 lr=7.28e-04 76482 B/s slots=255 overflow=0.000
+step 3000 t=643s train_bpb=1.611 lr=7.08e-04 76483 B/s slots=255 overflow=0.000
+step 3050 t=653s train_bpb=1.492 lr=6.89e-04 76482 B/s slots=255 overflow=0.000
+{"val_bpb": 1.7204485354797272, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 3081, "train_s": 660.0, "bytes": 50479104, "flops": 2883056276865024.0}
+step 3100 t=664s train_bpb=1.659 lr=6.69e-04 76483 B/s slots=255 overflow=0.000
+step 3150 t=675s train_bpb=1.606 lr=6.49e-04 76483 B/s slots=255 overflow=0.000
+step 3200 t=685s train_bpb=1.615 lr=6.30e-04 76483 B/s slots=255 overflow=0.000
+step 3250 t=696s train_bpb=1.565 lr=6.10e-04 76484 B/s slots=255 overflow=0.000
+step 3300 t=707s train_bpb=1.785 lr=5.91e-04 76484 B/s slots=255 overflow=0.000
+step 3350 t=718s train_bpb=1.615 lr=5.72e-04 76484 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6952026174185624, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 3362, "train_s": 720.2, "bytes": 55083008, "flops": 3146002986958848.0}
+step 3400 t=728s train_bpb=1.673 lr=5.53e-04 76483 B/s slots=255 overflow=0.000
+step 3450 t=739s train_bpb=1.535 lr=5.34e-04 76484 B/s slots=255 overflow=0.000
+step 3500 t=750s train_bpb=1.673 lr=5.16e-04 76486 B/s slots=255 overflow=0.000
+step 3550 t=760s train_bpb=1.511 lr=4.97e-04 76486 B/s slots=255 overflow=0.000
+step 3600 t=771s train_bpb=1.627 lr=4.79e-04 76486 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6761670100783188, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 3642, "train_s": 780.2, "bytes": 59670528, "flops": 3408013943635968.0}
+step 3650 t=782s train_bpb=1.677 lr=4.61e-04 76485 B/s slots=255 overflow=0.000
+step 3700 t=793s train_bpb=1.638 lr=4.44e-04 76485 B/s slots=255 overflow=0.000
+step 3750 t=803s train_bpb=1.683 lr=4.26e-04 76485 B/s slots=255 overflow=0.000
+step 3800 t=814s train_bpb=1.583 lr=4.09e-04 76487 B/s slots=255 overflow=0.000
+step 3850 t=825s train_bpb=1.601 lr=3.92e-04 76488 B/s slots=255 overflow=0.000
+step 3900 t=835s train_bpb=1.472 lr=3.76e-04 76487 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6583839093886465, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 3922, "train_s": 840.1, "bytes": 64258048, "flops": 3670024900313088.0}
+step 3950 t=846s train_bpb=1.561 lr=3.60e-04 76489 B/s slots=255 overflow=0.000
+step 4000 t=857s train_bpb=1.516 lr=3.44e-04 76488 B/s slots=255 overflow=0.000
+step 4050 t=868s train_bpb=1.693 lr=3.29e-04 76489 B/s slots=255 overflow=0.000
+step 4100 t=878s train_bpb=1.635 lr=3.13e-04 76488 B/s slots=255 overflow=0.000
+step 4150 t=889s train_bpb=1.593 lr=2.99e-04 76489 B/s slots=255 overflow=0.000
+step 4200 t=900s train_bpb=1.443 lr=2.84e-04 76489 B/s slots=255 overflow=0.000
+{"val_bpb": 1.641880669190165, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 4202, "train_s": 900.1, "bytes": 68845568, "flops": 3932035856990208.0}
+step 4250 t=910s train_bpb=1.612 lr=2.70e-04 76489 B/s slots=255 overflow=0.000
+step 4300 t=921s train_bpb=1.717 lr=2.57e-04 76488 B/s slots=255 overflow=0.000
+step 4350 t=932s train_bpb=1.719 lr=2.44e-04 76488 B/s slots=255 overflow=0.000
+step 4400 t=942s train_bpb=1.614 lr=2.31e-04 76488 B/s slots=255 overflow=0.000
+step 4450 t=953s train_bpb=1.560 lr=2.19e-04 76488 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6308160449590505, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 4482, "train_s": 960.1, "bytes": 73433088, "flops": 4194046813667328.0}
+step 4500 t=964s train_bpb=1.556 lr=2.07e-04 76488 B/s slots=255 overflow=0.000
+step 4550 t=975s train_bpb=1.557 lr=1.96e-04 76487 B/s slots=255 overflow=0.000
+step 4600 t=985s train_bpb=1.564 lr=1.85e-04 76487 B/s slots=255 overflow=0.000
+step 4650 t=996s train_bpb=1.590 lr=1.74e-04 76487 B/s slots=255 overflow=0.000
+step 4700 t=1007s train_bpb=1.665 lr=1.64e-04 76487 B/s slots=255 overflow=0.000
+step 4750 t=1017s train_bpb=1.630 lr=1.55e-04 76488 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6193345003857145, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 4762, "train_s": 1020.0, "bytes": 78020608, "flops": 4456057770344448.0}
+step 4800 t=1028s train_bpb=1.580 lr=1.46e-04 76489 B/s slots=255 overflow=0.000
+step 4850 t=1039s train_bpb=1.632 lr=1.38e-04 76489 B/s slots=255 overflow=0.000
+step 4900 t=1050s train_bpb=1.491 lr=1.30e-04 76488 B/s slots=255 overflow=0.000
+step 4950 t=1060s train_bpb=1.522 lr=1.22e-04 76488 B/s slots=255 overflow=0.000
+step 5000 t=1071s train_bpb=1.817 lr=1.15e-04 76488 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6104977996078047, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 5042, "train_s": 1080.0, "bytes": 82608128, "flops": 4718068727021568.0}
+step 5050 t=1082s train_bpb=1.556 lr=1.09e-04 76488 B/s slots=255 overflow=0.000
+step 5100 t=1092s train_bpb=1.643 lr=1.03e-04 76489 B/s slots=255 overflow=0.000
+step 5150 t=1103s train_bpb=1.450 lr=9.79e-05 76489 B/s slots=255 overflow=0.000
+step 5200 t=1114s train_bpb=1.576 lr=9.31e-05 76489 B/s slots=255 overflow=0.000
+step 5250 t=1125s train_bpb=1.556 lr=8.89e-05 76488 B/s slots=255 overflow=0.000
+step 5300 t=1135s train_bpb=1.595 lr=8.53e-05 76488 B/s slots=255 overflow=0.000
+{"val_bpb": 1.605067550596402, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 5323, "train_s": 1140.2, "bytes": 87212032, "flops": 4981015437115392.0}
+step 5350 t=1146s train_bpb=1.579 lr=8.22e-05 76488 B/s slots=255 overflow=0.000
+step 5400 t=1157s train_bpb=1.455 lr=7.96e-05 76488 B/s slots=255 overflow=0.000
+step 5450 t=1167s train_bpb=1.566 lr=7.76e-05 76488 B/s slots=255 overflow=0.000
+step 5500 t=1178s train_bpb=1.574 lr=7.62e-05 76488 B/s slots=255 overflow=0.000
+step 5550 t=1189s train_bpb=1.557 lr=7.53e-05 76489 B/s slots=255 overflow=0.000
+step 5600 t=1200s train_bpb=1.520 lr=7.50e-05 76489 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6009384793257648, "used": 0.7992187738418579, "overflow": 0.0, "slots": 255.0, "step": 5603, "train_s": 1200.2, "bytes": 91799552, "flops": 5243026393792512.0}
+chunk params=17.67M  est train FLOPs/byte=57.1M  device=cuda
+{"val_bpb": 7.977276607858252, "used": 0.7971719771623611, "overflow": 0.0, "slots": 254.85, "p_space": 0.24855695039423376, "p_other": 0.24948576211171902, "step": 0, "train_s": 0.0, "bytes": 0, "flops": 0.0}
+step 50 t=11s train_bpb=4.124 lr=7.50e-04 74530 B/s slots=278 overflow=0.000
+step 100 t=22s train_bpb=3.193 lr=1.50e-03 74709 B/s slots=275 overflow=0.000
+step 150 t=33s train_bpb=2.638 lr=1.50e-03 74822 B/s slots=267 overflow=0.000
+step 200 t=44s train_bpb=2.459 lr=1.50e-03 74882 B/s slots=263 overflow=0.000
+step 250 t=55s train_bpb=2.256 lr=1.49e-03 74900 B/s slots=261 overflow=0.000
+{"val_bpb": 2.3582745905401103, "used": 0.8136445254087448, "overflow": 0.0, "slots": 266.25, "p_space": 0.24112159553655046, "p_other": 0.25660816627553606, "step": 275, "train_s": 60.1, "bytes": 4505600, "flops": 257332189593600.0}
+step 300 t=66s train_bpb=2.310 lr=1.49e-03 74922 B/s slots=254 overflow=0.000
+step 350 t=77s train_bpb=2.155 lr=1.49e-03 74934 B/s slots=259 overflow=0.000
+step 400 t=87s train_bpb=2.185 lr=1.48e-03 74935 B/s slots=269 overflow=0.000
+step 450 t=98s train_bpb=2.060 lr=1.48e-03 74914 B/s slots=259 overflow=0.000
+step 500 t=109s train_bpb=2.351 lr=1.47e-03 74908 B/s slots=258 overflow=0.000
+{"val_bpb": 2.105746900639493, "used": 0.7820069640874863, "overflow": 0.0, "slots": 254.4, "p_space": 0.23253469376909996, "p_other": 0.24650766961784107, "step": 549, "train_s": 120.1, "bytes": 8994816, "flops": 513728625770496.0}
+step 550 t=120s train_bpb=2.069 lr=1.47e-03 74909 B/s slots=256 overflow=0.000
+step 600 t=131s train_bpb=2.145 lr=1.46e-03 74886 B/s slots=257 overflow=0.000
+step 650 t=142s train_bpb=2.158 lr=1.45e-03 74865 B/s slots=265 overflow=0.000
+step 700 t=153s train_bpb=2.066 lr=1.44e-03 74873 B/s slots=253 overflow=0.000
+step 750 t=164s train_bpb=1.971 lr=1.44e-03 74867 B/s slots=291 overflow=0.000
+step 800 t=175s train_bpb=2.026 lr=1.43e-03 74867 B/s slots=251 overflow=0.000
+{"val_bpb": 2.0254175966389263, "used": 0.7860352128744126, "overflow": 0.0, "slots": 255.65, "p_space": 0.24140079836954992, "p_other": 0.2465765029686397, "step": 823, "train_s": 180.1, "bytes": 13484032, "flops": 770125061947392.0}
+step 850 t=186s train_bpb=1.966 lr=1.42e-03 74853 B/s slots=261 overflow=0.000
+step 900 t=197s train_bpb=1.966 lr=1.41e-03 74859 B/s slots=254 overflow=0.000
+step 950 t=208s train_bpb=1.815 lr=1.40e-03 74855 B/s slots=259 overflow=0.000
+step 1000 t=219s train_bpb=1.942 lr=1.39e-03 74859 B/s slots=254 overflow=0.000
+step 1050 t=230s train_bpb=2.058 lr=1.38e-03 74852 B/s slots=255 overflow=0.000
+{"val_bpb": 1.9554955819796118, "used": 0.8046213328838349, "overflow": 0.0, "slots": 261.35, "p_space": 0.24373070268600897, "p_other": 0.25293724267423007, "step": 1097, "train_s": 240.1, "bytes": 17973248, "flops": 1026521498124288.0}
+step 1100 t=241s train_bpb=1.991 lr=1.36e-03 74843 B/s slots=258 overflow=0.000
+step 1150 t=252s train_bpb=1.840 lr=1.35e-03 74844 B/s slots=252 overflow=0.000
+step 1200 t=263s train_bpb=1.886 lr=1.34e-03 74843 B/s slots=259 overflow=0.000
+step 1250 t=274s train_bpb=2.023 lr=1.33e-03 74842 B/s slots=261 overflow=0.000
+step 1300 t=285s train_bpb=2.084 lr=1.31e-03 74841 B/s slots=262 overflow=0.000
+step 1350 t=296s train_bpb=1.983 lr=1.30e-03 74837 B/s slots=254 overflow=0.000
+{"val_bpb": 1.9301163773640284, "used": 0.8014186561107636, "overflow": 0.0, "slots": 262.1, "p_space": 0.2616464320041404, "p_other": 0.24897499544983234, "step": 1371, "train_s": 300.2, "bytes": 22462464, "flops": 1282917934301184.0}
+step 1400 t=307s train_bpb=1.856 lr=1.28e-03 74836 B/s slots=255 overflow=0.000
+step 1450 t=317s train_bpb=1.872 lr=1.27e-03 74835 B/s slots=268 overflow=0.000
+step 1500 t=328s train_bpb=2.024 lr=1.25e-03 74833 B/s slots=257 overflow=0.000
+step 1550 t=339s train_bpb=1.760 lr=1.24e-03 74832 B/s slots=245 overflow=0.000
+step 1600 t=350s train_bpb=1.808 lr=1.22e-03 74836 B/s slots=263 overflow=0.000
+{"val_bpb": 1.8980526112686376, "used": 0.8129254937171936, "overflow": 0.0, "slots": 266.6, "p_space": 0.2519006262388569, "p_other": 0.2546615019965584, "step": 1645, "train_s": 360.2, "bytes": 26951680, "flops": 1539314370478080.0}
+step 1650 t=361s train_bpb=1.837 lr=1.20e-03 74830 B/s slots=255 overflow=0.000
+step 1700 t=372s train_bpb=1.870 lr=1.19e-03 74825 B/s slots=262 overflow=0.000
+step 1750 t=383s train_bpb=1.839 lr=1.17e-03 74817 B/s slots=263 overflow=0.000
+step 1800 t=394s train_bpb=1.899 lr=1.15e-03 74816 B/s slots=260 overflow=0.000
+step 1850 t=405s train_bpb=1.781 lr=1.14e-03 74816 B/s slots=263 overflow=0.000
+step 1900 t=416s train_bpb=1.985 lr=1.12e-03 74818 B/s slots=259 overflow=0.000
+{"val_bpb": 1.850126068366578, "used": 0.7983142673969269, "overflow": 0.0, "slots": 259.15, "p_space": 0.23867186331007598, "p_other": 0.251447287686419, "step": 1918, "train_s": 420.0, "bytes": 31424512, "flops": 1794775053238272.0}
+step 1950 t=427s train_bpb=1.797 lr=1.10e-03 74820 B/s slots=256 overflow=0.000
+step 2000 t=438s train_bpb=1.977 lr=1.08e-03 74817 B/s slots=257 overflow=0.000
+step 2050 t=449s train_bpb=1.840 lr=1.06e-03 74818 B/s slots=268 overflow=0.000
+step 2100 t=460s train_bpb=1.784 lr=1.04e-03 74814 B/s slots=256 overflow=0.000
+step 2150 t=471s train_bpb=1.749 lr=1.02e-03 74811 B/s slots=261 overflow=0.000
+{"val_bpb": 1.8325793062357212, "used": 0.7812260389328003, "overflow": 0.0, "slots": 254.35, "p_space": 0.23774576758736693, "p_other": 0.2454097529396841, "step": 2192, "train_s": 480.1, "bytes": 35913728, "flops": 2051171489415168.0}
+step 2200 t=482s train_bpb=1.844 lr=1.00e-03 74809 B/s slots=266 overflow=0.000
+step 2250 t=493s train_bpb=1.659 lr=9.85e-04 74804 B/s slots=268 overflow=0.000
+step 2300 t=504s train_bpb=1.732 lr=9.66e-04 74804 B/s slots=266 overflow=0.000
+step 2350 t=515s train_bpb=1.836 lr=9.46e-04 74803 B/s slots=260 overflow=0.000
+step 2400 t=526s train_bpb=1.755 lr=9.26e-04 74804 B/s slots=258 overflow=0.000
+step 2450 t=537s train_bpb=1.799 lr=9.06e-04 74806 B/s slots=259 overflow=0.000
+{"val_bpb": 1.8018301153295975, "used": 0.7973172575235367, "overflow": 0.0, "slots": 258.0, "p_space": 0.2470645913136548, "p_other": 0.24977188406586437, "step": 2466, "train_s": 540.1, "bytes": 40402944, "flops": 2307567925592064.0}
+step 2500 t=548s train_bpb=1.805 lr=8.85e-04 74807 B/s slots=255 overflow=0.000
+step 2550 t=558s train_bpb=1.672 lr=8.65e-04 74807 B/s slots=259 overflow=0.000
+step 2600 t=569s train_bpb=1.750 lr=8.45e-04 74806 B/s slots=255 overflow=0.000
+step 2650 t=580s train_bpb=1.661 lr=8.24e-04 74805 B/s slots=258 overflow=0.000
+step 2700 t=591s train_bpb=1.511 lr=8.04e-04 74805 B/s slots=259 overflow=0.000
+{"val_bpb": 1.7825100314865618, "used": 0.8030222207307816, "overflow": 0.0, "slots": 258.6, "p_space": 0.2471716662042041, "p_other": 0.2518188528268951, "step": 2740, "train_s": 600.1, "bytes": 44892160, "flops": 2563964361768960.0}
+step 2750 t=602s train_bpb=1.646 lr=7.84e-04 74810 B/s slots=256 overflow=0.000
+step 2800 t=613s train_bpb=1.549 lr=7.63e-04 74811 B/s slots=257 overflow=0.000
+step 2850 t=624s train_bpb=1.678 lr=7.43e-04 74811 B/s slots=260 overflow=0.000
+step 2900 t=635s train_bpb=1.692 lr=7.22e-04 74807 B/s slots=257 overflow=0.000
+step 2950 t=646s train_bpb=1.667 lr=7.02e-04 74810 B/s slots=260 overflow=0.000
+step 3000 t=657s train_bpb=1.636 lr=6.82e-04 74811 B/s slots=270 overflow=0.000
+{"val_bpb": 1.750051745789224, "used": 0.8000786781311036, "overflow": 0.0, "slots": 258.2, "p_space": 0.2558755311626419, "p_other": 0.2493916227621448, "step": 3014, "train_s": 660.1, "bytes": 49381376, "flops": 2820360797945856.0}
+step 3050 t=668s train_bpb=1.524 lr=6.62e-04 74812 B/s slots=259 overflow=0.000
+step 3100 t=679s train_bpb=1.690 lr=6.42e-04 74811 B/s slots=262 overflow=0.000
+step 3150 t=690s train_bpb=1.636 lr=6.22e-04 74811 B/s slots=261 overflow=0.000
+step 3200 t=701s train_bpb=1.640 lr=6.02e-04 74813 B/s slots=255 overflow=0.000
+step 3250 t=712s train_bpb=1.586 lr=5.82e-04 74815 B/s slots=262 overflow=0.000
+{"val_bpb": 1.724047805595249, "used": 0.7845176041126252, "overflow": 0.0, "slots": 253.55, "p_space": 0.23196879279887478, "p_other": 0.2475043330005736, "step": 3288, "train_s": 720.0, "bytes": 53870592, "flops": 3076757234122752.0}
+step 3300 t=723s train_bpb=1.808 lr=5.63e-04 74816 B/s slots=259 overflow=0.000
+step 3350 t=734s train_bpb=1.640 lr=5.44e-04 74818 B/s slots=255 overflow=0.000
+step 3400 t=745s train_bpb=1.715 lr=5.25e-04 74822 B/s slots=257 overflow=0.000
+step 3450 t=755s train_bpb=1.556 lr=5.06e-04 74822 B/s slots=258 overflow=0.000
+step 3500 t=766s train_bpb=1.703 lr=4.87e-04 74825 B/s slots=255 overflow=0.000
+step 3550 t=777s train_bpb=1.534 lr=4.69e-04 74827 B/s slots=255 overflow=0.000
+{"val_bpb": 1.7079418797167907, "used": 0.7958256840705872, "overflow": 0.0, "slots": 256.75, "p_space": 0.2506359442443985, "p_other": 0.2486725540780533, "step": 3563, "train_s": 780.1, "bytes": 58376192, "flops": 3334089423716352.0}
+step 3600 t=788s train_bpb=1.654 lr=4.51e-04 74829 B/s slots=261 overflow=0.000
+step 3650 t=799s train_bpb=1.698 lr=4.33e-04 74831 B/s slots=255 overflow=0.000
+step 3700 t=810s train_bpb=1.676 lr=4.15e-04 74833 B/s slots=261 overflow=0.000
+step 3750 t=821s train_bpb=1.700 lr=3.98e-04 74837 B/s slots=254 overflow=0.000
+step 3800 t=832s train_bpb=1.605 lr=3.81e-04 74837 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6850579627834434, "used": 0.7936825573444366, "overflow": 0.0, "slots": 256.0, "p_space": 0.26359520147597804, "p_other": 0.24586641914214172, "step": 3837, "train_s": 840.0, "bytes": 62865408, "flops": 3590485859893248.0}
+step 3850 t=843s train_bpb=1.617 lr=3.65e-04 74839 B/s slots=262 overflow=0.000
+step 3900 t=854s train_bpb=1.486 lr=3.49e-04 74842 B/s slots=254 overflow=0.000
+step 3950 t=865s train_bpb=1.577 lr=3.33e-04 74842 B/s slots=261 overflow=0.000
+step 4000 t=876s train_bpb=1.536 lr=3.17e-04 74848 B/s slots=254 overflow=0.000
+step 4050 t=887s train_bpb=1.708 lr=3.02e-04 74850 B/s slots=256 overflow=0.000
+step 4100 t=897s train_bpb=1.654 lr=2.87e-04 74854 B/s slots=256 overflow=0.000
+{"val_bpb": 1.666750151625121, "used": 0.7974948734045029, "overflow": 0.0, "slots": 257.1, "p_space": 0.23721547068750176, "p_other": 0.25137944623770075, "step": 4112, "train_s": 900.0, "bytes": 67371008, "flops": 3847818049486848.0}
+step 4150 t=908s train_bpb=1.628 lr=2.73e-04 74856 B/s slots=259 overflow=0.000
+step 4200 t=919s train_bpb=1.461 lr=2.59e-04 74860 B/s slots=257 overflow=0.000
+step 4250 t=930s train_bpb=1.631 lr=2.46e-04 74864 B/s slots=255 overflow=0.000
+step 4300 t=941s train_bpb=1.745 lr=2.33e-04 74866 B/s slots=259 overflow=0.000
+step 4350 t=952s train_bpb=1.751 lr=2.20e-04 74870 B/s slots=253 overflow=0.000
+{"val_bpb": 1.651829538775542, "used": 0.7971349120140075, "overflow": 0.0, "slots": 256.25, "p_space": 0.2523908156970429, "p_other": 0.24887098016816317, "step": 4388, "train_s": 960.2, "bytes": 71892992, "flops": 4106085992497152.0}
+step 4400 t=963s train_bpb=1.633 lr=2.08e-04 74874 B/s slots=256 overflow=0.000
+step 4450 t=974s train_bpb=1.573 lr=1.97e-04 74878 B/s slots=257 overflow=0.000
+step 4500 t=985s train_bpb=1.578 lr=1.86e-04 74882 B/s slots=254 overflow=0.000
+step 4550 t=995s train_bpb=1.580 lr=1.75e-04 74885 B/s slots=254 overflow=0.000
+step 4600 t=1006s train_bpb=1.592 lr=1.65e-04 74887 B/s slots=254 overflow=0.000
+step 4650 t=1017s train_bpb=1.616 lr=1.55e-04 74891 B/s slots=257 overflow=0.000
+{"val_bpb": 1.6398569923331252, "used": 0.7946160554885864, "overflow": 0.0, "slots": 255.8, "p_space": 0.25044663486420543, "p_other": 0.24826414809141148, "step": 4663, "train_s": 1020.1, "bytes": 76398592, "flops": 4363418182090752.0}
+step 4700 t=1028s train_bpb=1.686 lr=1.46e-04 74893 B/s slots=254 overflow=0.000
+step 4750 t=1039s train_bpb=1.650 lr=1.37e-04 74896 B/s slots=253 overflow=0.000
+step 4800 t=1050s train_bpb=1.607 lr=1.29e-04 74900 B/s slots=255 overflow=0.000
+step 4850 t=1061s train_bpb=1.648 lr=1.22e-04 74903 B/s slots=257 overflow=0.000
+step 4900 t=1072s train_bpb=1.510 lr=1.15e-04 74907 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6311905371813042, "used": 0.7899357795715332, "overflow": 0.0, "slots": 253.45, "p_space": 0.2454859509667925, "p_other": 0.2473484328808904, "step": 4938, "train_s": 1080.0, "bytes": 80904192, "flops": 4620750371684352.0}
+step 4950 t=1083s train_bpb=1.544 lr=1.08e-04 74910 B/s slots=255 overflow=0.000
+step 5000 t=1094s train_bpb=1.832 lr=1.03e-04 74915 B/s slots=256 overflow=0.000
+step 5050 t=1104s train_bpb=1.566 lr=9.73e-05 74918 B/s slots=254 overflow=0.000
+step 5100 t=1115s train_bpb=1.674 lr=9.25e-05 74920 B/s slots=255 overflow=0.000
+step 5150 t=1126s train_bpb=1.481 lr=8.83e-05 74923 B/s slots=256 overflow=0.000
+step 5200 t=1137s train_bpb=1.610 lr=8.47e-05 74924 B/s slots=257 overflow=0.000
+{"val_bpb": 1.6255894836001974, "used": 0.7881804049015045, "overflow": 0.0, "slots": 253.25, "p_space": 0.24895962564297333, "p_other": 0.24616941204939552, "step": 5214, "train_s": 1140.2, "bytes": 85426176, "flops": 4879018314694656.0}
+step 5250 t=1148s train_bpb=1.563 lr=8.16e-05 74927 B/s slots=254 overflow=0.000
+step 5300 t=1159s train_bpb=1.615 lr=7.92e-05 74929 B/s slots=255 overflow=0.000
+step 5350 t=1170s train_bpb=1.598 lr=7.73e-05 74932 B/s slots=255 overflow=0.000
+step 5400 t=1181s train_bpb=1.472 lr=7.59e-05 74935 B/s slots=255 overflow=0.000
+step 5450 t=1192s train_bpb=1.585 lr=7.52e-05 74937 B/s slots=255 overflow=0.000
+{"val_bpb": 1.6211966597361969, "used": 0.7950737535953522, "overflow": 0.0, "slots": 255.8, "p_space": 0.24247599563495487, "p_other": 0.24967933296610262, "step": 5489, "train_s": 1200.1, "bytes": 89931776, "flops": 5136350504288256.0}
+[        Pass] Causality (leak test): All causality, pooling-equivalence and trim checks passed, so gains below are not leakage.
+[        Fail] Primary: equal wall-clock: chunk_k4 is 0.3222 bpb worse than vanilla at equal training time, from a single seed. Run the seeds phase before trusting it.
+[        Fail] Primary: time to reach vanilla's final loss: chunk_k4 never reached vanilla's final loss within the budget.
+[        Fail] Primary: equal FLOPs: at 5.8 PFLOPs: chunk_k4 1.7984 vs vanilla 1.4776 bpb (+0.3207).
+[        Fail] Control: learned vs fixed boundaries: fixed-rate pooling is better by 0.2028 bpb; learned boundaries hurt.
+[Inconclusive] Diagnostic: do boundaries find words?: P(boundary after a space) = 0.000 vs 0.055 elsewhere (0.00×). Weak or no alignment with word breaks.
+[     Not run] Fair baseline: tuned lr for both: lr sweep not run.
+[        Pass] Secondary: throughput vs context length (bench): chunk throughput advantage goes from 2.14× at L=512 to 2.86× at L=4096, growing with context length.
+[     Not run] Secondary: quality gap vs context length: context phase not run.
+
+report written to C:\Users\DELL\Desktop\EXPERIMENT\runs\report.html
+### finished Mon Nov 30 04:36:57 GMTST 2026

@@ -1,0 +1,10 @@
+bench configs: vanilla layers=8 | chunk back=6 n_loc=1 k=4 ksz=5
+     L      model  params(M)    bytes/s  mem(GB)
+   512    vanilla      14.85      50347     3.24
+   512      chunk      14.56     107539     1.76
+  1024    vanilla      14.85      48062     3.24
+  1024      chunk      14.56     107438     1.76
+  2048    vanilla      14.85      43220     3.24
+  2048      chunk      14.56     103262     1.77
+  4096    vanilla      14.85      35616     3.25
+  4096      chunk      14.56     101884     1.77
